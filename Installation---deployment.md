@@ -3,7 +3,7 @@
   - PostgreSQL
   - Either `yarn` or `npm`
 
-### Installation / Deployment
+### Install with plain Node
   ```sh
   git clone https://github.com/AlphaNecron/Void.git
   cd Void
@@ -14,7 +14,7 @@
   yarn start # or npm start
   ```
 
-### Docker
+### Install with Docker
   ```sh
   git clone https://github.com/AlphaNecron/Void.git --branch=v1
   cd Void
@@ -24,7 +24,7 @@
   docker run -p 3000:3000 -v $PWD/config.json:/void/config.json -d alphanecron/void:v1
   ```
 
-### Docker compose
+### Install with Docker Compose
   ```sh
   git clone https://github.com/AlphaNecron/Void.git --branch=v1
   cd Void
